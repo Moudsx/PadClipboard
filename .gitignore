@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Android
+lan-clipboard-android/.gradle/
+lan-clipboard-android/**/build/
+lan-clipboard-android/local.properties
+
+# .NET
+lan-clipboard-host/**/bin/
+lan-clipboard-host/**/obj/
+
+# Runtime data
+lan-clipboard-host/src/ClipboardLanHost.Api/media/
+
+# Keep packaged deliverables
+!artifacts/
+!artifacts/PadClipboard-android-debug.apk
+!artifacts/PadClipboard-host-win-x64.zip
